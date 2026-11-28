@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es-BO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Siga su reserva · Chalet La Suisse</title>
+<meta name="theme-color" content="#14110f">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/emblem.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root { --red:#ed1c24; --red-600:#c4121a; --wine:#14110f; --wine-2:#211c19; --cream:#f7f2e8; --cream-2:#e7dcc6; --mustard:#fdb813; --ink:#1d1714; --muted:#5f554d; --green:#008c44; --paper:#fffdf8; --ease:cubic-bezier(.2,.8,.2,1); }
+*{box-sizing:border-box} body{margin:0;font-family:"DM Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit} img{display:block;max-width:100%}
+.top{background:var(--wine);color:var(--cream);padding:28px 20px 120px;text-align:center}
+.brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:44px;height:44px;background:#fff;border-radius:11px;padding:4px}
+.brand small{display:block;font-family:Cinzel,serif;letter-spacing:.55em;font-size:.6rem;color:var(--mustard)}
+.brand span{font-family:"Cormorant Garamond",serif;font-size:1.6rem;font-weight:600;line-height:1}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(2.6rem,8vw,4.4rem);line-height:1;margin:46px 0 12px}
+h1 em{color:var(--mustard)}
+.lede{opacity:.8;max-width:46ch;margin:0 auto}
+.checker{height:30px;background:linear-gradient(90deg,transparent 13px,#fff 13px 27px,transparent 27px) 0 50%/40px 4px repeat-x,linear-gradient(90deg,transparent 18px,#fff 18px 22px,transparent 22px) 0 50%/40px 14px repeat-x,var(--red)}
+.card{max-width:620px;margin:-90px auto 40px;background:var(--paper);border-radius:26px;box-shadow:0 40px 80px -30px rgba(20,17,15,.45);padding:28px clamp(20px,5vw,36px);position:relative}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.code{font-family:"Cormorant Garamond",serif;font-size:2.2rem;font-weight:600;letter-spacing:.03em}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:var(--cream-2);font-weight:700;font-size:.82rem}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0;text-align:center}
+.facts div{background:var(--cream);border-radius:16px;padding:14px 8px}
+.facts b{display:block;font-family:"Cormorant Garamond",serif;font-size:1.5rem;line-height:1.1}
+.facts small{color:var(--muted);font-size:.74rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700}
+ol.tl{list-style:none;margin:10px 0 22px;padding:0}
+ol.tl li{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;padding:10px 0;color:var(--muted);position:relative}
+ol.tl li::before{content:"";width:16px;height:16px;border-radius:50%;border:2px solid var(--cream-2);margin-left:8px;background:#fff}
+ol.tl li:not(:last-child)::after{content:"";position:absolute;left:16px;top:34px;height:calc(100% - 20px);width:2px;background:var(--cream-2)}
+ol.tl li.done{color:var(--ink)} ol.tl li.done::before{background:var(--green);border-color:var(--green)}
+ol.tl li.now{color:var(--ink);font-weight:700} ol.tl li.now::before{background:var(--mustard);border-color:var(--mustard);box-shadow:0 0 0 0 rgba(253,184,19,.6);animation:p 1.8s infinite}
+@keyframes p{70%{box-shadow:0 0 0 10px rgba(253,184,19,0)}100%{box-shadow:0 0 0 0 rgba(253,184,19,0)}}
+ol.tl time{font-size:.82rem;color:var(--muted);font-weight:400}
+.items{border-top:1px dashed var(--cream-2);padding-top:14px;margin-bottom:18px}
+.items li{display:flex;justify-content:space-between}
+.cancel{background:rgba(237,28,36,.08);color:var(--red-600);border-radius:14px;padding:14px 16px;margin:16px 0;font-weight:600}
+.btn{display:flex;justify-content:center;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:700;text-decoration:none;margin-top:10px}
+.btn--wa{background:#25d366;color:#08311a} .btn--ghost{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.foot{text-align:center;font-size:.82rem;color:var(--muted);padding:0 20px 40px}
+.skel{height:220px;border-radius:16px;background:linear-gradient(90deg,var(--cream) 25%,#fff 50%,var(--cream) 75%);background-size:200% 100%;animation:sk 1.4s infinite}
+@keyframes sk{to{background-position:-200% 0}}
+@media (max-width:480px){.facts{grid-template-columns:1fr 1fr 1fr}.facts b{font-size:1.2rem}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/"><img src="/assets/brand/emblem.svg" alt="" width="44" height="44"><span style="text-align:left"><small>CHALET</small><span>La Suisse</span></span></a>
+  <h1 id="h1">Siga su <em>reserva</em></h1>
+  <p class="lede" id="lede">Consultando el estado…</p>
+</header>
+<div class="checker" aria-hidden="true"></div>
+<main class="card" id="card" aria-live="polite"><div class="skel"></div></main>
+<p class="foot">Chalet La Suisse · Calle Los Gomeros N.º 98, Sirari · (+591-3) 343 6070</p>
+<script src="/js/core.js"></script>
+<script src="/js/config.js"></script>
+<script>
+(function () {
+  "use strict";
+  const C = window.CHALET_CORE, CFG = window.CHALET_CONFIG || {};
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const token = new URLSearchParams(location.search).get("t") || "";
+  const card = document.getElementById("card");
+  const HEAD = {
+    pending: ["¡Recibimos su <em>solicitud</em>!", "El equipo la revisará y le confirmará por WhatsApp en breve."],
+    confirmed: ["Su mesa le <em>espera</em>", "Reserva confirmada. ¡Nos vemos pronto en el Chalet!"],
+    seated: ["¡Bienvenido al <em>Chalet</em>!", "Que disfrute la velada."],
+    completed: ["Gracias por <em>su visita</em>", "Fue un placer recibirle. ¡Le esperamos de nuevo!"],
+    cancelled: ["Reserva <em>cancelada</em>", "Si fue un error, escríbanos y la reprogramamos con gusto."],
+    no_show: ["Le <em>extrañamos</em>", "No pudimos recibirle esta vez. ¿Reprogramamos?"],
+  };
+  const STEPS = [["pending", "Solicitud recibida"], ["confirmed", "Reserva confirmada"], ["seated", "En la mesa"], ["completed", "Velada completada"]];
+  const hhmm = (iso) => new Intl.DateTimeFormat("es-BO", { timeZone: "America/La_Paz", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date(iso));
+  const wa = (num, text) => `https://wa.me/${num}?text=${encodeURIComponent(text)}`;
+  let timer = null;
+
+  function notFound() {
+    document.getElementById("h1").innerHTML = "No encontramos <em>esa reserva</em>";
+    document.getElementById("lede").textContent = "Revise el enlace que recibió por WhatsApp o escríbanos.";
+    card.innerHTML = `<a class="btn btn--wa" href="${wa("59170441133", "Hola, no encuentro mi reserva en línea.")}" target="_blank" rel="noopener">Escribir por WhatsApp</a><a class="btn btn--ghost" href="/">Volver al inicio</a>`;
+  }
+  function render(r) {
+    const h = HEAD[r.status] || HEAD.pending;
+    document.getElementById("h1").innerHTML = h[0];
+    document.getElementById("lede").textContent = (r.first_name ? r.first_name + ", " : "") + h[1].charAt(0).toLowerCase() + h[1].slice(1);
+    const at = {}; (r.events || []).forEach((e) => { at[e.status] = e.at; });
+    const idx = STEPS.findIndex((s) => s[0] === r.status);
+    const ended = r.status === "cancelled" || r.status === "no_show";
+    card.innerHTML = `
+      <div class="row"><span class="code">${esc(r.code)}</span><span class="pill">${r.kind === "evento" ? "🎉 Celebración" : "🍽️ Reserva"}</span></div>
+      <div class="facts"><div><small>Fecha</small><b>${esc(C.prettyDate(r.date).replace(/^\w+ /, (d) => d.charAt(0).toUpperCase() + d.slice(1)))}</b></div><div><small>Hora</small><b>${esc(r.time)}</b></div><div><small>Personas</small><b>${esc(r.party)}</b></div></div>
+      ${ended ? `<div class="cancel">${r.status === "no_show" ? "Marcada como no asistida." : "Cancelada"}${r.cancel_reason ? " · " + esc(r.cancel_reason) : ""}</div>` : `
+      <ol class="tl">${STEPS.map((s, i) => `<li class="${i < idx ? "done" : i === idx ? (r.status === "completed" ? "done" : "now") : ""}"><span>${s[1]}</span><time>${at[s[0]] ? hhmm(at[s[0]]) : ""}</time></li>`).join("")}</ol>`}
+      ${r.occasion ? `<p><b>Ocasión:</b> ${esc(r.occasion)}</p>` : ""}
+      ${(r.items || []).length ? `<ul class="items" style="list-style:none;padding-left:0"><li style="font-weight:700;margin-bottom:6px"><span>Pre-selección</span><span>${esc(C.money(r.preorder_subtotal, "Bs"))}</span></li>${r.items.map((i) => `<li><span>${esc(i.qty)}× ${esc(i.name)}</span></li>`).join("")}</ul>` : ""}
+      <a class="btn btn--wa" href="${esc(wa(r.store.whatsapp, `Hola, consulto por mi reserva ${r.code}`))}" target="_blank" rel="noopener">Consultar por la reserva ${esc(r.code)}</a>
+      <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Chalet La Suisse " + (r.store.address || ""))}" target="_blank" rel="noopener">Cómo llegar ↗</a>`;
+    if (["completed", "cancelled", "no_show"].includes(r.status)) clearInterval(timer);
+  }
+  async function load() {
+    if (!/^[0-9a-f-]{36}$/i.test(token) || !CFG.supabaseUrl) return notFound();
+    try {
+      const res = await fetch(CFG.supabaseUrl.replace(/\/$/, "") + "/rest/v1/rpc/track_reservation", { method: "POST", headers: { "Content-Type": "application/json", apikey: CFG.supabaseKey, Authorization: "Bearer " + CFG.supabaseKey }, body: JSON.stringify({ token }) });
+      const r = await res.json();
+      if (!res.ok || !r || !r.code) return notFound();
+      render(r);
+    } catch (e) { document.getElementById("lede").textContent = "Sin conexión. Reintentando…"; }
+  }
+  load(); timer = setInterval(load, 15000);
+})();
+</script>
+</body>
+</html>

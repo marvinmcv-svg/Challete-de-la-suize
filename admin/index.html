@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es-BO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Backoffice · Chalet La Suisse</title>
+<meta name="theme-color" content="#14110f">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/emblem.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:wght@500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form class="login__card" id="loginForm">
+    <img src="/assets/brand/emblem.svg" alt="" width="64" height="64">
+    <h1><small>CHALET</small>La Suisse</h1>
+    <p class="muted">Backoffice del equipo</p>
+    <label class="f"><span>Correo</span><input class="in" type="email" id="lEmail" autocomplete="username" required></label>
+    <label class="f"><span>Contraseña</span><input class="in" type="password" id="lPass" autocomplete="current-password" required></label>
+    <button class="b b--red b--block">Ingresar</button>
+    <p class="err" id="lErr" role="alert"></p>
+  </form>
+</div>
+<div id="app" class="app" hidden>
+  <aside class="side">
+    <a class="side__brand" href="#/"><img src="/assets/brand/emblem.svg" alt="" width="36" height="36"><span><small>CHALET</small>La Suisse</span></a>
+    <nav id="nav" aria-label="Secciones"></nav>
+    <div class="side__me" id="me"></div>
+  </aside>
+  <main class="main" id="view" tabindex="-1"></main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/js/config.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

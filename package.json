@@ -1,0 +1,8 @@
+{
+  "name": "chalet-la-suisse",
+  "private": true,
+  "description": "Chalet La Suisse website, Suiz·IA reservation assistant, Supabase backend and backoffice",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test tests/*.test.js", "seed": "node scripts/seed-sql.js > supabase/seed.sql" },
+  "dependencies": { "@anthropic-ai/sdk": "^1.14.0", "openai": "^7.65.0" }
+}

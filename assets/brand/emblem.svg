@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Chalet La Suisse">
+  <!-- Traced from the restaurant's own logo (chaletlasuisse.com/santacruz/wp-content/uploads/2016/04/logo.png): red #ED1C24, gold #FDB813, green #008C44 -->
+  <path d="M4 96V4a92 92 0 0 1 92 92Z" fill="#ED1C24"/>
+  <path d="M18 96V30a66 66 0 0 1 66 66Z" fill="#fff"/>
+  <path d="M24 96V40a56 56 0 0 1 56 56Z" fill="#008C44"/>
+  <path d="M31 96V52a44 44 0 0 1 44 44Z" fill="#fff"/>
+  <rect x="38" y="50" width="34" height="34" rx="5" fill="#FDB813"/>
+  <path d="M43 55l24 24" stroke="#0071A2" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M67 55L43 79" stroke="#ED1C24" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M62 52v6m3-6v6m-6-6v6" stroke="#ED1C24" stroke-width="1.6" stroke-linecap="round"/>
+</svg>
